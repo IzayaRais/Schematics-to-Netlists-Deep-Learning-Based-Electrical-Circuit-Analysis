@@ -9,18 +9,7 @@
 
 Official repository for the paper: **"From Schematics to Netlists: Deep Learning Based Electrical Circuit Analysis"**, presented at the **2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)**, Chittagong, Bangladesh.
 
----
 
-## 👥 Authors
-* **Md. Mahidul Haque** ([mahidulhaque18@gmail.com](mailto:mahidulhaque18@gmail.com))
-* **Md. Mozahidul Islam**\* ([mozahidulsabbir@gmail.com](mailto:mozahidulsabbir@gmail.com)) *(Corresponding Author)*
-* **Fariha Zaman** ([farihazaman7@gmail.com](mailto:farihazaman7@gmail.com))
-* **Anindya Chanda Tirtha** ([anindyatirtha5@gmail.com](mailto:anindyatirtha5@gmail.com))
-* **Md. Raisul Islam Ratul** ([ratulraisul3@gmail.com](mailto:ratulraisul3@gmail.com)) - [ResearchGate Profile](https://www.researchgate.net/profile/Md-Raisul-Ratul)
-
-*Department of Electrical, Electronic and Communication Engineering, Military Institute of Science and Technology, Dhaka, Bangladesh.*
-
----
 
 ## 📌 Citation & Publications
 If you use this work or findings in your research, please cite our paper:
